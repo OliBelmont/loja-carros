@@ -1,0 +1,1 @@
+<?php echo 'Checkout via WhatsApp'; ?>
